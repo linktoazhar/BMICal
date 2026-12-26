@@ -1,7 +1,8 @@
 import streamlit as st
 
 st.set_page_config(
-    page_title="AM BMI Calculator",
+    page_title="BMI Calculator",
+    st.subheader("Streamlit App"),
     page_icon="⚖️",
     layout="centered",
 )
